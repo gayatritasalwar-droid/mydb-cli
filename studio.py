@@ -27,13 +27,65 @@ CUSTOM_CSS = """
         color: #e5e7eb;
     }
 
+    .stApp h1, .stApp h2, .stApp h3, .stApp h4,
+    .stApp label, .stApp label p,
+    div[data-testid="stCaptionContainer"],
+    div[data-testid="stMarkdownContainer"] p,
+    div[data-testid="stMarkdownContainer"] li {
+        color: #e2e8f0 !important;
+    }
+
+    code {
+        background: rgba(30, 41, 59, 0.92) !important;
+        color: #93c5fd !important;
+        padding: 0.15rem 0.4rem !important;
+        border-radius: 6px !important;
+        border: 1px solid rgba(148, 163, 184, 0.25) !important;
+    }
+
     section[data-testid="stSidebar"] {
         background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
         border-right: 1px solid rgba(148, 163, 184, 0.18);
     }
 
-    section[data-testid="stSidebar"] * {
-        color: #e2e8f0;
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3,
+    section[data-testid="stSidebar"] label,
+    section[data-testid="stSidebar"] p,
+    section[data-testid="stSidebar"] span {
+        color: #e2e8f0 !important;
+    }
+
+    /* Inputs, textareas & selectboxes */
+    div[data-baseweb="input"] > div,
+    div[data-baseweb="textarea"] > div,
+    div[data-baseweb="select"] > div {
+        background-color: #0f172a !important;
+        color: #f8fafc !important;
+        border-color: rgba(148, 163, 184, 0.35) !important;
+    }
+    div[data-baseweb="input"] input,
+    div[data-baseweb="textarea"] textarea,
+    div[data-baseweb="select"] span {
+        color: #f8fafc !important;
+        -webkit-text-fill-color: #f8fafc !important;
+    }
+    ul[data-baseweb="menu"] {
+        background-color: #0f172a !important;
+        color: #f8fafc !important;
+    }
+    ul[data-baseweb="menu"] li {
+        color: #f8fafc !important;
+    }
+
+    /* Alerts */
+    div[data-testid="stAlert"] {
+        background-color: rgba(30, 41, 59, 0.85) !important;
+        border: 1px solid rgba(148, 163, 184, 0.28) !important;
+    }
+    div[data-testid="stAlert"] p {
+        color: #f1f5f9 !important;
     }
 
     /* Hero banner */
